@@ -1,0 +1,18 @@
+# Python
+*.pyc
+__pycache__/
+*.pyo
+
+# Django
+db.sqlite3
+/staticfiles/
+/media/
+
+# Virtual environment
+venv/
+
+# OS files
+.DS_Store
+
+# Model file (optional - if you don't want to share weights)
+new_model.h5

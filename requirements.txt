@@ -1,0 +1,4 @@
+django
+tensorflow
+pillow
+numpy
