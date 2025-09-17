@@ -1,18 +1,27 @@
 # Python
-*.pyc
 __pycache__/
+*.pyc
 *.pyo
+*.pyd
+*.db
 
-# Django
-db.sqlite3
-/staticfiles/
-/media/
-
-# Virtual environment
+# Environments
 venv/
+.env
 
-# OS files
-.DS_Store
+# Data
+*.bmp
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+*.csv
+*.sqlite3
+*.zip
+*.tar
+*.gz
 
-# Model file (optional - if you don't want to share weights)
-new_model.h5
+# Large model
+*.h5
+*.hdf5
